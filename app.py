@@ -243,9 +243,9 @@ with st.sidebar:
         sidebar_claude = ""
         demo_mode = False
     else:
-        sidebar_perplexity = st.text_input("Perplexity API Key", type="password")
-        sidebar_claude = st.text_input("Claude API Key", type="password")
-        demo_mode = not (bool(sidebar_perplexity) and bool(sidebar_claude))
+        demo_mode = True
+        sidebar_perplexity = ""
+        sidebar_claude = ""
 
     st.markdown("---")
     st.markdown("### 🤖 How The Agent Works")
